@@ -6,7 +6,7 @@ Multi-source analysis of U.S. birth rates and individual depression scores using
 Ingests and cleans NHANES cycles (1999–2021) into MongoDB, applies survey weights, bridges changing survey metrics across cycles, and joins age-group features to CDC fertility rates. Trains XGBoost models with SHAP for both aggregate birth rates and individual depression scores.
 
 ## Key Technical Work
-- MongoDB aggregation pipelines for survey-weighted averages (including 2019 pre-pandemic weights)
+- MongoDB aggregation pipelines for survey-sampling-weighted for YOY aggregates
 - Metric bridging across cycles: quadratic scaling for MET activity, testosterone unit/adjustment, alcohol frequency mapping, and mean of DPQ items for depression
 - Age-group fertility modeling with stratified train/test split
 - Individual-level depression model with derived sleep duration and one-hot marital status
