@@ -26,8 +26,13 @@ Ingests and cleans NHANES cycles (1999–2021) into MongoDB, applies survey weig
 - CDC Wonder birth rates
 
 ## Results
-- Fertility: housing ownership and female college graduation were the strongest features; test performance was weaker than a prior-year baseline
-- Depression: individual-level predictors with SHAP summary; limited by low counts at high scores
+Fertility Model: housing ownership and female college graduation were the strongest features. test performance was weaker than a prior-year baseline.
+![Actual vs Predicted](figures/fertility_actual_vs_predicted.png)
+
+![SHAP Summary](figures/fertility_shap.png)
+
+Depression: individual-level predictors with SHAP summary however limited by low counts of high depression (sampling bias lol)
+![SHAP Summary](figures/depression_shap.png)
 
 ## Limitations
-Fertility model overfit and underperformed a simple baseline. Depression analysis is constrained by sparse high scores. Several survey metrics changed across cycles and required manual bridging.
+Fertility model overfit and underperformed a simple baseline. Depression analysis is constrained by sparse high depression scores. Several survey metrics changed across cycles and required manual bridging.
